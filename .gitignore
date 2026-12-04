@@ -2,3 +2,5 @@
 node_modules
 backend/.venv
 out
+backend/__pycache__
+*.__pyc
